@@ -1,0 +1,43 @@
+@url=http://localhost:3000/alumnos
+
+###Get de alumnos
+
+GET {{url}}
+
+###Get con id
+
+GET {{url}}/5
+
+###Agregar alumno
+
+POST {{url}}
+Content-Type: application/json
+
+{
+    "nombre": "Josesito" ,
+    "materia_id": 1,
+    "nota1": 9,
+    "nota2": 8,
+    "nota3": 9
+}
+
+###PUT de alumno con id
+
+PUT {{url}}/13
+Content-Type: application/json
+
+{
+    "nombre": "Raul Medina de la Rosa que pasa Mae" ,
+    "materia_id": 2,
+    "nota1": 9,
+    "nota2": 10,
+    "nota3": 8
+}
+
+###DELETE
+
+DELETE {{url}}/4
+
+
+
+

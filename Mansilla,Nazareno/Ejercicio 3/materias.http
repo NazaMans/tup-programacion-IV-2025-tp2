@@ -1,0 +1,35 @@
+@url=http://localhost:3000/materias
+
+###Get de alumnos
+
+GET {{url}}
+
+###Get con id
+
+GET {{url}}/1
+
+###Agregar alumno
+
+POST {{url}}
+Content-Type: application/json
+
+{
+    "nombre": "Matematicas"
+}
+
+###PUT de alumno con id
+
+PUT {{url}}/4
+Content-Type: application/json
+
+{
+    "nombre": "Biologia"
+}
+
+###DELETE
+
+DELETE {{url}}/2
+
+
+
+
