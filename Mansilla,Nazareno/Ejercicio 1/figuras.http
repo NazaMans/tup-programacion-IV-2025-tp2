@@ -1,0 +1,35 @@
+@url=http://localhost:3000/figuras
+
+###Get de figuras
+
+GET {{url}}
+
+###Get de figuras con id
+
+GET {{url}}/5
+
+###Agregar "figura"
+
+POST {{url}}
+Content-Type: application/json
+
+{
+    "base": 80,
+    "altura": 55
+}
+
+###PUT figura
+
+PUT {{url}}/1
+Content-Type: application/json
+
+{
+    "base": 60,
+    "altura": 33
+}
+
+###DELETE
+
+DELETE {{url}}/1
+
+
